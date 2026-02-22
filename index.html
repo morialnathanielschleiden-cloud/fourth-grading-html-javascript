@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en"> 
+<head>
+ <meta charset="UTF-8"> 
+ <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+ <title>Contact Form</title> 
+ <link rel="stylesheet" href="style.css">
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer"
+ />
+</head>
+<body> 
+    <div class="container">
+        <div class="form-container">
+         <button class="info-btn" onclick="toggleInfo()">
+            <i class="fas fa-info-circle"></i>
+         </button>
+
+         <div id="info-panel">
+            <p>
+               <button class="close-info-btn" onclick="toggleInfo()">×</button>
+               This is NOT an offical website of JPENHS, this is a performace task created by Nathaniel Morial from Grade 8 Schleiden.
+            </p>
+         </div>
+
+         <h1>Contact JPENHS</h1>
+         <p>Fill out the form below for more inquiries </p>
+         
+         <form>
+            <div class ="input-group">
+                <div class ="input-field">
+                    <i class="fas fa-user"></i>
+                    <input type ="text" placeholder="Name" required/>
+                </div>
+
+                <div class ="input-field">
+                    <i class="fas fa-envelope"></i>
+                    <input type ="email" placeholder="Email" required/>
+                </div>
+                <div class ="input-field">
+                    <i class="fas fa-phone"></i>
+                    <input type ="text" placeholder="Phone Number" required/>
+                </div>
+                <div class ="input-field">
+                    <i class="fas fa-tag"></i>
+                    <input type ="text" placeholder="Subject" required/>
+                </div>
+            </div>
+            <div class="message-field">
+                    <i class="fas fa-message"></i>
+                    <textarea placeholder=" Your Message" required></textarea>
+                    </div>
+            <button type="submit">
+                        <div class="btn-content">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                    </button>
+         </form>
+                  </form>
+         <hr class="section-divider">
+
+         <div class="contact-info">
+            <h2>Contact Information</h2>
+         </div>
+         <div class="contact-info">
+            <div class="info-item">
+               <i class="fas fa-map-marker-alt"></i>
+               <span>Jacinto P. Elpa National Highschool STE curriculum</span>
+            </div>
+            <div class="info-item">
+               <i class="fas fa-envelope"></i>
+               <span>section.schleiden@gmail.com</span>
+            </div>
+            <div class="info-item">
+               <i class="fas fa-phone"></i>
+               <span>+69 12 345 6789</span>
+            </div>
+         </div>
+        </div>
+    </div>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <h2>Thank You!</h2>
+            <p>Your message has been sent successfully.</p>
+            <button onclick="closeModal()">Close</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+ </body>
+</html> 
